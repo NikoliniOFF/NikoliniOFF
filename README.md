@@ -34,6 +34,8 @@
 
 <a href="https://nikolinioff.github.io/SpotDesk/"><img src="./assets/spotdesk.svg" width="404" alt="SpotDesk"/></a> <a href="https://nikolinioff.github.io/IslandDesk/"><img src="./assets/islanddesk.svg" width="404" alt="IslandDesk"/></a>
 
+<a href="https://nikolinioff.github.io/CleanDesk/"><img src="./assets/cleandesk.svg" width="404" alt="CleanDesk"/></a>
+
 <table>
 <tr><td>🤖 <b>Боты для Discord и Telegram</b></td><td>Antwoord AI, 5stack-bot, BotHouse</td></tr>
 <tr><td>🏠 <b>Antwoord FamQ</b></td><td>Семейный сайт с входом через Discord</td></tr>
